@@ -1,0 +1,51 @@
+# ── Secrets ──────────────────────────────────────────────
+.env
+*.env
+secrets.toml
+
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+wheels/
+*.pyo
+*.pyc
+.cache/
+
+# ── Virtual Environments ──────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# ── IDEs & Editors ────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ── Streamlit ─────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Logs & Output ─────────────────────────────────────────
+*.log
+logs/
+output/
+generated/
+
+# ── Misc ──────────────────────────────────────────────────
+*.tmp
+*.bak
+.coverage
+htmlcov/
+.pytest_cache/
